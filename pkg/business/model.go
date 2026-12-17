@@ -188,7 +188,7 @@ type PortfolioSpec struct {
 	CorrelationPeriod int           `json:"correlationPeriod" binding:"min=1,max=1825"`  //--- 5 years max
 	PeriodType        db.PeriodType `json:"periodType"        binding:"required"`
 	RunPeriod         int           `json:"runPeriod"         binding:"min=0,max=52"`
-	Paused            bool          `json:"paused"            binding:"required"`
+	Paused            bool          `json:"paused"`
 }
 
 //-----------------------------------------------------------------------------
